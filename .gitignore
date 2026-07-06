@@ -1,0 +1,14 @@
+# Virtual environment
+.venv.
+*venv*
+/venv
+
+# Python cache files
+__pycache__/
+
+# Ignore static file
+/files
+
+# Ignore Model
+/models
+/hf_cached_models
